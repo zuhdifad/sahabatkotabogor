@@ -24,29 +24,6 @@ Dibangun dengan **HTML**, **Bootstrap 5**, dan **JavaScript** (tanpa backend).
 
 ---
 
-## Cara Deploy ke Vercel
-
-### 1. Push ke GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/USERNAME/sahabat-webapp.git
-git push -u origin main
-```
-
-### 2. Deploy ke Vercel
-
-1. Buka [vercel.com](https://vercel.com) dan login dengan GitHub
-2. Klik **Add New Project**
-3. Import repository `sahabat-webapp`
-4. Framework Preset pilih **Other**
-5. Klik **Deploy**
-
----
-
 ## Struktur Folder
 
 ```
